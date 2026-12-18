@@ -1,0 +1,84 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#main {
+    background-color: #FFF8E9;
+    padding: 30px;
+}
+
+/* About Us Heading */
+#h1 {
+    text-align: center;
+    color: #5C3522;
+    margin-bottom: 30px;
+    font-family: Georgia, serif;
+}
+
+/* About Section */
+#about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 30px;
+}
+
+#about img {
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+#about p {
+    width: 40%;
+    font-size: 20px;
+    line-height: 1.8;
+    color: #4A3328;
+}
+
+/* Speciality Section */
+#special {
+    text-align: center;
+    padding: 35px;
+    margin-top: 20px;
+}
+
+#special h1 {
+    color: #5C3522;
+    margin-bottom: 25px;
+}
+
+#special p {
+    display: inline-block;
+    background-color: #F5E7D2;
+    color: #5C3522;
+    padding: 25px 35px;
+    margin: 10px;
+    border-radius: 10px;
+    font-size: 18px;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+}
+
+/* Mission Section */
+#mission {
+    text-align: center;
+    padding: 40px;
+    background-color: #5C3522;
+    color: white;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+#mission h1 {
+    margin-bottom: 15px;
+}
+
+#mission p {
+    font-size: 18px;
+    line-height: 1.8;
+}

@@ -1,0 +1,139 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#main {
+    background-color: #FFF8E9;
+    padding: 30px;
+}
+
+/* Heading */
+#head {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+#head h1 {
+    color: #5C3522;
+    font-size: 35px;
+    font-family: Georgia, serif;
+    margin-bottom: 15px;
+}
+
+#head p {
+    color: #4A3328;
+    font-size: 17px;
+}
+
+/* Contact Details */
+#contact {
+    width: 40%;
+    background-color: #F5E7D2;
+    padding: 30px;
+    border-radius: 10px;
+    color: #5C3522;
+}
+
+#contact h1 {
+    margin-bottom: 25px;
+}
+
+#contact p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* Form */
+#form {
+    width: 50%;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+}
+
+#form form {
+    display: flex;
+    flex-direction: column;
+}
+
+#form label {
+    color: #5C3522;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+#form input,
+#form textarea {
+    padding: 12px;
+    border: 1px solid #D5B99A;
+    border-radius: 5px;
+    margin-bottom: 18px;
+    font-size: 15px;
+    outline: none;
+}
+
+#form textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+#form input:focus,
+#form textarea:focus {
+    border-color: #C58B45;
+}
+
+#form button {
+    background-color: #C58B45;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 5px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+#form button:hover {
+    background-color: #9C642B;
+}
+
+/* Contact and Form side by side */
+#contact,
+#form {
+    display: inline-block;
+    vertical-align: top;
+    margin: 1%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #contact,
+    #form {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    #main {
+        padding: 15px;
+    }
+}
+
+#map {
+    text-align: center;
+    padding: 35px;
+    margin-top: 30px;
+}
+
+#map h1 {
+    color: #5C3522;
+    margin-bottom: 25px;
+    font-family: Georgia, serif;
+}
+
+#map iframe {
+    border-radius: 10px;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.2);
+}
